@@ -1,0 +1,38 @@
+# Experiment outputs and checkpoints
+runs/
+model/
+models/
+smoke_runs/
+*.pth
+*.pt
+*.ckpt
+events.out.tfevents.*
+*.log
+pid*.txt
+
+# Medical images and generated datasets
+data/
+*.h5
+*.hdf5
+*.raw
+*.mhd
+*.nii
+*.nii.gz
+*.zip
+
+# Python/editor caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+.DS_Store
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+

@@ -1,0 +1,12 @@
+h5py
+matplotlib
+MedPy
+numpy
+scikit-image
+scipy
+SimpleITK
+tensorboardX
+torch
+torchvision
+tqdm
+
